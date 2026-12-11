@@ -1,0 +1,9 @@
+{
+  "appId": "com.novastriker.galaxyshooter",
+  "appName": "Nova Striker",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#040711"
+  }
+}

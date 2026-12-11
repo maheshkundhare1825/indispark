@@ -1,0 +1,30 @@
+{
+  "name": "Nova Striker \u2014 Space Galaxy Shooter",
+  "short_name": "Nova Striker",
+  "description": "Free Space Galaxy Shooter with enemy waves, Dreadnought boss fights, EMP Nova bombs, and ship upgrades.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#040711",
+  "theme_color": "#040711",
+  "categories": [
+    "games",
+    "action",
+    "arcade"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
